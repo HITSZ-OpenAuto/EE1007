@@ -18,27 +18,44 @@
   - 能把魔法电路的魔法原理清楚明白地让绝大多数同学能听懂，定性定量结合，风格类似上交大郑益慧。
   - 而且老师上课活力十足，绝对不会无聊。
 
-## 教材与线上资源
-<!-- TOML-SECTION: title="教材与线上资源" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材与线上资源-1" author_type="list" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
-- **模拟电子技术基础**（童诗白 / 华成英 / 高等教育出版社 / 第五版或第六版 / textbook）
-- **新概念模拟电路**（杨建国 / 西安交通大学 / textbook）
-- **The Art of Electronics**（Paul Horowitz & Winfield Hill / 3rd ed. / textbook）
-- **模拟电子技术基础学习辅导与习题解答**（华成英 / 高等教育出版社 / textbook）
-- **模拟电子技术**（Robert L. Boylestad 著 / 李立华 等译 / 电子工业出版社 / 第九版 / textbook）
+教材：清华大学童诗白、华成英主编，模拟电子技术基础（第五版或第六版），高等教育出版社。
+
+参考书：
+
+- 西安交通大学杨建国，新概念模拟电路。
+- Paul Horowitz & Winfield Hill, The Art of Electronics(3rd ed.), 2015.
+- 清华大学华成英主编，模拟电子技术基础学习辅导与习题解答，高等教育出版社。
+- Robert L. Boylestad等著，李立华等译. 模拟电子技术（第九版），电子工业出版社。
+
+## 学习建议
+<!-- TOML-SECTION: title="学习建议" -->
+
+<!-- TOML-ITEM: id="item-学习建议-1" -->
+
+### 网课推荐
 
 以下这些网课对于学习很有帮助：
 
 1. [模拟电子技术基础 上交大 郑益慧主讲](https://www.bilibili.com/video/BV1Gt411b7Zq)
 2. [华成英 - 模拟电子技术基础](https://www.bilibili.com/video/BV19s411a7KL)
 
+> 文 / [Oliver Wu](https://github.com/OliverWu515)，2023-12
+
+<!-- TOML-ITEM: id="item-学习建议-2" -->
+
 - 对于作业，尽量不要只抄指导书的答案而不加以思考。指导书的解题过程较为呆板，如果无法理解，可以参考以下习题讲解视频，两个视频风格不同，可以相互补充：
   - 第一个视频更加从定量计算的角度去解决问题，遇到题目会更加愿意去画出其直流通路、交流通路（如果需要，分别画出低频段、中频段、高频段等效电路）通过计算解决问题，从而打牢基础
   - 第二个视频更从定性分析的角度去解决问题，会更多地应用在前面学习的过程中积累的性质和思路去解决后面的问题，更能培养做题的直觉
 
-> 文 / [psp_dada](https://github.com/pspdada)，2024-07，[Oliver Wu](https://github.com/OliverWu515)，2023-12
+1. [模拟电子技术基础第1-9章习题讲解](https://www.bilibili.com/video/BV1i14y1b7TM/)
+2. [童诗白&华成英 教材 第五版 课后习题讲解](https://www.bilibili.com/video/BV1mB4y1v79T/)
+
+> 文 / [psp_dada](https://github.com/pspdada)，2024-07
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
